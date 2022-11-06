@@ -19,6 +19,11 @@ This will be chosen depending on the environment variables chosen.
 
 ## Necessary steps:
 
+Install [capnproto](https://capnproto.org/).
+In debian based systems this can be done with:
+`sudo apt install capnproto`
+It is also available in several other distros with the same name.
+
 The `env` file should be placed at the root of each of the tests (in microbenchmarks it would be /testing-grounds/microbenchmarks/env) and should contain the following:
 ```
 #The local variable indicates the type of functioning. If you want to run this test locally, keep it at 1
