@@ -15,7 +15,7 @@ There are two possible ways of running these test:
 This will be chosen depending on the environment variables chosen.
 
 The `env` file should be placed at the root of each of the tests (in microbenchmarks it would be /testing-grounds/microbenchmarks/env) and should contain the following:
-`
+```
 #The local variable indicates the type of functioning. If you want to run this test locally, keep it at 1
 #If you want to run this test in multiple system scenario set this to 0
 export LOCAL=1
@@ -77,15 +77,15 @@ export REQUEST_SLEEP_MILLIS=0
 
 #This is a variable to indicate the path of a script to provide operating system statistics. It does not need to be set if you are testing FeBFT.
 export PATH_TO_OS_STATS="/"
-`
+```
 Each of the variables' meaning is described in the env file.
 
 You will also need another file, `env_id` that should contain the following:
-`
+```
 #This variable is only used in the various systems mode. In this mode, this variable should indicate the ID of the replica in this system
 #In the client machine this is also not used.
 export ID=0
-`
+```
 
 After adding these two files, you can go to the `Cargo.toml` file in the microbenchmarks/rust/Cargo.toml folder to choose which version of febft you want to use. By default it searches for the febft version at the same level of the testing-grounds folder. You can alter this to your preference within the Rust possibilities.
 
@@ -96,24 +96,24 @@ This will generate all of the necessary certificates for the clients and the rep
 ### If you are running in local mode you do not need to do this step:
 You will then need to update `generate_conf_cop` to reflect the IP addresses of your replica and client machines.
 This should generate a replicas.config file that looks like this:
-`
+```
 0 srv0 10.11.12.1 10000 12000
 1 srv1 10.11.12.2 10001 12001
 2 srv2 10.11.12.3 10002 12002
 3 srv3 10.11.12.4 10003 12003
-`
+```
 Where the first column is the ID of the replica, then the name of the replica, then the IP and then the replica facing port (port used for replica-replica communication) and client facing port (port used for replica-client communication)
 
 It should also generate a clients.config file that looks like this:
 
-`
+```
 1000 cli1000 10.11.12.5 11000
 1001 cli1001 10.11.12.5 11001
 1002 cli1002 10.11.12.5 11002
 1003 cli1003 10.11.12.5 11003
 1004 cli1004 10.11.12.5 11004
 1005 cli1005 10.11.12.5 11005
-`
+```
 
 It is similar to the replica config file, except without the port for replica-client communication, since it will only communicate with replicas, never other clients.
 
