@@ -1,3 +1,4 @@
+## Obtain testing-grounds
 In order to run the microbenchmarks you must obtain [testing grounds](https://github.com/febft/testing-grounds).
 
 At the moment, there are two tests that are available to run (the rest of the tests are old and not yet adapted to the new changes of FeBFT) microbenchmarks and microbenchmarks-async.
@@ -8,11 +9,15 @@ At the moment (5/11/22), the timers that trigger the leader election are not act
 
 After obtaining the testing grounds, choose what test you want to run and in what configuration.
 
+## Modes of functioning
+
 There are two possible ways of running these test:
 * Locally, on a single machine (which does not represent a real world use case of the system)
 * On various systems (at least 5, with 4 of those for replicas and 1 for clients (a case of f=1)
 
 This will be chosen depending on the environment variables chosen.
+
+## Necessary steps:
 
 The `env` file should be placed at the root of each of the tests (in microbenchmarks it would be /testing-grounds/microbenchmarks/env) and should contain the following:
 ```
