@@ -124,3 +124,11 @@ After all this is done, you should go back to the base microbenchmarks folder an
 
 You can then run:
 `./run clients` to start all of the clients. This should be ran on a different terminal if you are using the local mode.
+
+# Running microbenchmarks-async
+
+Running microbenchmarks-async is very similar to the previously mentioned protocol so you should repeat it, except in the `microbenchmarks-async` directory. The only change is that when you are writing the env file, you should add the following:
+```
+#This indicates how many concurrent requests should be executed by each individual client.
+export CONCURRENT_RQS=1
+```
