@@ -44,5 +44,5 @@ We chose this networking approach because there were no options in Rust for conn
 
 ### Ram usage in replica:
 ![ram_usage_0](https://user-images.githubusercontent.com/4153112/200632051-094c86af-1f1f-487c-9c93-922416243924.png)
-
-
+As we can see, the RAM usage is always increasing (starting at around 11.8GB and ending at around 12.6GB). This increase is because of the logging of messages and because of the fact we never actually perform enough operations to trigger a checkpoint, which would cause the log to be cleared and the RAM usage would drop. The RAM usage measured is of the entire system.
+We can see that because we don't use a Garbage collected programming language, the handling of the memory is smooth and causes no performance problems for the overall system.
