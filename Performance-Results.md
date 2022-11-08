@@ -21,7 +21,7 @@ We assigned 4 machines to run as replicas and the last machine to run as a clien
 The 95th percentile average of operations per second (in order to ignore the initial measurement and other issues unrelated to the protocol) is of 121914 operations per second. The average is of 111000.
 
 ### Batch Size
-![batch_size](https://user-images.githubusercontent.
+![batch_size](https://user-images.githubusercontent.com/4153112/200635556-9086a983-4928-4df8-9141-0a75d9dc9954.png)
 
 ## CPU Usage:
 
