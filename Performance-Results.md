@@ -2,7 +2,7 @@
 Here we present the performance results we obtained from running the microbenchmarks-async benchmark.
 For this test, we used 150 clients performing 60 concurrent requests.
 
-The system was tested using 5 machines connected locally on LAN with the following specs:
+The system was tested using 5 machines connected locally on 1GBe LAN with the following specs:
 
 * 2x AMD EPYC 7272 12 Core 2.9 GHz with SMT enabled.
 * 256 GB DDR4 RAM
